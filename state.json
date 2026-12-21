@@ -1,17 +1,17 @@
 {
   "Home": {
-    "ok": false,
-    "since": "2026-12-21T07:34:45.842681+00:00",
-    "last_alert": "2026-12-21T17:11:22.769539+00:00"
+    "ok": true,
+    "since": null,
+    "last_alert": null
   },
   "Panel": {
-    "ok": false,
-    "since": "2026-12-21T07:34:45.842681+00:00",
-    "last_alert": "2026-12-21T17:11:22.769539+00:00"
+    "ok": true,
+    "since": null,
+    "last_alert": null
   },
   "Carta": {
-    "ok": false,
-    "since": "2026-12-21T07:34:45.842681+00:00",
-    "last_alert": "2026-12-21T17:11:22.769539+00:00"
+    "ok": true,
+    "since": null,
+    "last_alert": null
   }
 }
